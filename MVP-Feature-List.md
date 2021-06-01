@@ -2,10 +2,8 @@
 
 ## 1. Home
 * If not logged in: Show login/sign up buttons in header
-* If logged in: Shows profile info, list of rooms
-* Add demo user button to header as well
-* Sign Up button in middle with background image if not logged in
-* Bonus: When logged in, shows activity feed of followed users
+* If logged in: Shows profile info
+* Random trivia question as splash
 
 ## 2. Log In Modal
 * Enter username/email and password into a form, with Login button
@@ -22,7 +20,7 @@
   * Select Field for question category
   * Field for difficulty (?)
   * 4 Fields for answers, one for real answer and up to 3 for incorrect answers
-* Section for users to rate/comment on individual questions
+* Page for users to comment on individual questions
 
 ## 5. Create Question sets
 * Create custom set of trivia questions by manually selecting questions for people to play
