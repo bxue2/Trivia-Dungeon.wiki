@@ -31,9 +31,9 @@
 * Search for questions with filters and by words
 * Bonus: Search for question sets by title
 
-#Bonuses (?):
+# Bonuses (?):
 
-#Option A:
+# Option A:
 ## 7. Host/Join a Trivia Room
 * Create live room 
 * Host can set question set to run, either custom set or a randomized one
