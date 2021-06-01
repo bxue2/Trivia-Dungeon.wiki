@@ -22,12 +22,19 @@
   * Select Field for question category
   * 4 Fields for answers, one for real answer and 3 for incorrect answers
 
+# Option A:
 ## 5. Create Question sets
 * Create custom set of trivia questions by manually selecting own questions
 * Bonus: Let other users view/rate question sets
 
-## 5. Host/Join a Trivia Room
+## 6. Host/Join a Trivia Room
 * Create live room 
 * Host can set question set to run, either custom set or a randomized one
 * People that join can race each other for high scores
 
+# Option B: 
+## 5. Daily Dungeon Run
+* Every day, there will be a set of trivia questions that every user can run once
+* Leaderboard for whoever scores the highest
+* Users can track their scores over time
+* Users can comment on the daily dungeon run (only can be viewed if user has already submitted a score)
