@@ -38,7 +38,7 @@
 * Host can set question set to run, either custom set or a randomized one
 * People that join can race each other for high scores
 
-## 7. Daily Dungeon Run
+## 8. Daily Dungeon Run
 * Every day, there will be a set of trivia questions that every user can run once
 * Leaderboard for whoever scores the highest
 * Users can track their scores over time
