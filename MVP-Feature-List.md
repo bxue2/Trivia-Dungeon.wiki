@@ -31,7 +31,7 @@
 * Search for questions with filters and by words
 * Bonus: Search for question sets by title
 
-Bonuses (?):
+#Bonuses (?):
 
 #Option A:
 ## 7. Host/Join a Trivia Room
