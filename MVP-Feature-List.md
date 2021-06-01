@@ -20,20 +20,29 @@
 * Form for adding
   * Input field for question
   * Select Field for question category
-  * 4 Fields for answers, one for real answer and 3 for incorrect answers
+  * Field for difficulty (?)
+  * 4 Fields for answers, one for real answer and up to 3 for incorrect answers
+* Section for users to rate/comment on individual questions
 
-# Option A:
 ## 5. Create Question sets
-* Create custom set of trivia questions by manually selecting own questions
-* Bonus: Let other users view/rate question sets
+* Create custom set of trivia questions by manually selecting questions for people to play
+* Or randomly generate set of questions from db to play by picking from some filters
+* Bonus: Let other users view/rate/comment on question sets
 
-## 6. Host/Join a Trivia Room
+## 6. Search
+* Search for questions with filters and by words
+* Bonus: Search for question sets by title
+
+Bonuses (?):
+
+#Option A:
+## 7. Host/Join a Trivia Room
 * Create live room 
 * Host can set question set to run, either custom set or a randomized one
 * People that join can race each other for high scores
 
 # Option B: 
-## 5. Daily Dungeon Run
+## 7. Daily Dungeon Run
 * Every day, there will be a set of trivia questions that every user can run once
 * Leaderboard for whoever scores the highest
 * Users can track their scores over time
