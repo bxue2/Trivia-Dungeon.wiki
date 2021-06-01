@@ -64,3 +64,8 @@
 * **Delete:** Deletes a comment
   + `DELETE /api/comments/:id`
 ***
+***
+## Categories (read-only)
+***
+* **Get:** Get list of categories
+  + `GET /api/categories` 
