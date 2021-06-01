@@ -49,3 +49,18 @@
 * **Delete:** Deletes a set
   + `DELETE /api/sets/:id`
 ***
+***
+## Comments (for questions)
+***
+* **Create:** Create a new comment
+  + `POST /api/comments` 
+
+* **Get:** Get all comments for a question
+  + `POST /api/comments/:questionid`
+
+* **Edit:** Edits a comment
+  + `PUT /api/comments/:id` 
+
+* **Delete:** Deletes a comment
+  + `DELETE /api/comments/:id`
+***
