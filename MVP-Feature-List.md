@@ -28,7 +28,7 @@
 * Bonus: Let other users view/rate/comment on question sets
 
 ## 6. Search
-* Search for questions with filters and by words
+* Search for questions with filters and by words from whole db
 * Bonus: Search for question sets by title
 
 # Bonuses (?):
