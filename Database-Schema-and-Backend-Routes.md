@@ -26,7 +26,7 @@
   + `POST /api/questions` 
 
 * **Get:** Get a specific question
-  + `POST /api/questions/:id`
+  + `GET /api/questions/:id`
 
 * **Edit:** Edits an existing question
   + `PUT /api/questions/:id` 
@@ -41,7 +41,7 @@
   + `POST /api/sets` 
 
 * **Get:** Get a specific set
-  + `POST /api/sets/:id`
+  + `GET /api/sets/:id`
 
 * **Edit:** Edits an existing set
   + `PUT /api/sets/:id` 
@@ -56,7 +56,7 @@
   + `POST /api/comments` 
 
 * **Get:** Get all comments for a question
-  + `POST /api/comments/:questionid`
+  + `GET /api/comments/:questionid`
 
 * **Edit:** Edits a comment
   + `PUT /api/comments/:id` 
